@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,6 +9,7 @@
 
   <title>Shravani Kalekar | Portfolio</title>
 
+  <!-- CSS -->
   <link rel="stylesheet" href="style.css">
 
   <!-- Google Fonts -->
@@ -21,6 +23,7 @@
 
   <!-- NAVBAR -->
   <header class="site-header">
+
     <nav class="navbar container" aria-label="Main navigation">
 
       <a href="#home" class="logo">Shravani<span>.</span></a>
@@ -44,7 +47,13 @@
 
       <a href="#contact" class="nav-btn">Let's Talk ↗</a>
 
+      <!-- DARK / LIGHT MODE BUTTON -->
+      <button type="button" id="themeToggle" class="theme-toggle">
+        🌙 Dark Mode
+      </button>
+
     </nav>
+
   </header>
 
   <main>
@@ -69,6 +78,7 @@
         </p>
 
         <div class="hero-actions">
+
           <a href="#projects" class="btn btn-primary">
             Explore My Work ↗
           </a>
@@ -76,9 +86,11 @@
           <a href="#contact" class="btn btn-secondary">
             Contact Me
           </a>
+
         </div>
 
         <div class="social-links">
+
           <a href="https://github.com/shravani-125"
              target="_blank" rel="noopener noreferrer">
             GitHub ↗
@@ -87,6 +99,7 @@
           <a href="mailto:shravanikalekar12@gmail.com">
             Email ↗
           </a>
+
         </div>
 
       </div>
@@ -107,12 +120,15 @@
 
     </section>
 
+
     <!-- ABOUT SECTION -->
     <section class="section section-shell" id="about">
 
       <div class="section-heading reveal">
+
         <span class="eyebrow">GET TO KNOW ME</span>
         <h2>About <span>Me</span></h2>
+
       </div>
 
       <div class="about-card reveal">
@@ -164,16 +180,20 @@
           </div>
 
         </div>
+
       </div>
 
     </section>
+
 
     <!-- EDUCATION SECTION -->
     <section class="section section-shell" id="education">
 
       <div class="section-heading reveal">
+
         <span class="eyebrow">MY ACADEMIC BACKGROUND</span>
         <h2>My <span>Education</span></h2>
+
       </div>
 
       <article class="education-card reveal">
@@ -200,12 +220,15 @@
 
     </section>
 
+
     <!-- SKILLS SECTION -->
     <section class="section section-shell" id="skills">
 
       <div class="section-heading reveal">
+
         <span class="eyebrow">WHAT I WORK WITH</span>
         <h2>Technical <span>Skills</span></h2>
+
       </div>
 
       <div class="skills-grid">
@@ -267,17 +290,19 @@
 
     </section>
 
+
     <!-- PROJECTS SECTION -->
     <section class="section section-shell" id="projects">
 
       <div class="section-heading reveal">
-        <span class="eyebrow">MY RECENT WORK</span>
 
+        <span class="eyebrow">MY RECENT WORK</span>
         <h2>Featured <span>Projects</span></h2>
 
         <p>
           Some projects that showcase my development journey.
         </p>
+
       </div>
 
       <div class="projects-grid">
@@ -286,10 +311,12 @@
         <article class="project-card reveal">
 
           <div class="project-image amazon-image">
+
             <div class="project-placeholder">
               <span>🛒</span>
               <strong>Amazon Clone</strong>
             </div>
+
           </div>
 
           <div class="project-content">
@@ -310,7 +337,9 @@
             </div>
 
           </div>
+
         </article>
+
 
         <!-- PROJECT 2 -->
         <article class="project-card reveal">
@@ -345,7 +374,9 @@
             </a>
 
           </div>
+
         </article>
+
 
         <!-- PROJECT 3 -->
         <article class="project-card reveal">
@@ -381,7 +412,9 @@
             </a>
 
           </div>
+
         </article>
+
 
         <!-- PROJECT 4 -->
         <article class="project-card reveal">
@@ -415,7 +448,9 @@
             </a>
 
           </div>
+
         </article>
+
 
         <!-- PROJECT 5 -->
         <article class="project-card reveal">
@@ -450,10 +485,13 @@
             </a>
 
           </div>
+
         </article>
 
       </div>
+
     </section>
+
 
     <!-- CONTACT SECTION -->
     <section class="section section-shell" id="contact">
@@ -482,48 +520,82 @@
           </p>
 
           <div class="contact-item contact-email">
+
             <h4>Email</h4>
+
             <a href="mailto:shravanikalekar12@gmail.com">
               shravanikalekar12@gmail.com
             </a>
+
           </div>
 
           <div class="contact-item contact-github">
+
             <h4>GitHub</h4>
+
             <a href="https://github.com/shravani-125"
                target="_blank" rel="noopener noreferrer">
               github.com/shravani-125
             </a>
+
           </div>
 
           <div class="contact-item contact-location">
+
             <h4>Location</h4>
             <p>Mumbai, Maharashtra</p>
+
           </div>
 
         </div>
 
-        <form class="contact-form"
-              action="mailto:shravanikalekar12@gmail.com"
-              method="post"
-              enctype="text/plain">
+
+        <!-- CONTACT FORM WITH EMAIL VALIDATION -->
+        <form class="contact-form" id="contactForm" novalidate>
 
           <label for="name">Your Name</label>
-          <input type="text" id="name" name="Name"
-                 placeholder="Enter your name" required>
+
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your name"
+            required
+          >
 
           <label for="email">Your Email</label>
-          <input type="email" id="email" name="Email"
-                 placeholder="Enter your email" required>
+
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+          >
 
           <label for="message">Your Message</label>
-          <textarea id="message" name="Message" rows="5"
-                    placeholder="Write your message..."
-                    required></textarea>
+
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            placeholder="Write your message..."
+            required
+          ></textarea>
 
           <button type="submit" class="btn btn-primary">
             Send Message ↗
           </button>
+
+          <!-- ERROR MESSAGE -->
+          <p id="emailError"
+             class="form-message error-message"
+             role="alert"></p>
+
+          <!-- SUCCESS MESSAGE -->
+          <p id="successMessage"
+             class="form-message success-message"
+             role="status"></p>
 
         </form>
 
@@ -533,16 +605,33 @@
 
   </main>
 
+
   <!-- FOOTER -->
   <footer class="footer">
 
-    <a href="#home" class="logo">Shravani<span>.</span></a>
+    <a href="#home" class="logo">
+      Shravani<span>.</span>
+    </a>
 
     <p>Designed & Built with care by Shravani Kalekar</p>
 
     <p>© 2026 All Rights Reserved.</p>
 
   </footer>
+
+
+  <!-- BACK TO TOP BUTTON -->
+  <button
+    type="button"
+    id="backToTop"
+    aria-label="Back to top"
+    title="Back to top">
+    ↑
+  </button>
+
+
+  <!-- JAVASCRIPT FILE -->
+  <script src="script.js"></script>
 
 </body>
 </html>
