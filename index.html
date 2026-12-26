@@ -5,7 +5,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Shravani Kalekar's personal portfolio">
+
+  <meta name="description" content="Shravani Kalekar's personal portfolio showcasing web development skills, projects and education.">
+
+  <meta name="theme-color" content="#fff5fb">
 
   <title>Shravani Kalekar | Portfolio</title>
 
@@ -16,10 +19,15 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
 </head>
 
 <body>
+
+  <!-- SKIP LINK -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <!-- NAVBAR -->
   <header class="site-header">
@@ -28,12 +36,16 @@
 
       <a href="#home" class="logo">Shravani<span>.</span></a>
 
-      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <input
+        type="checkbox"
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-label="Toggle navigation menu">
 
-      <label for="menu-toggle" class="menu-icon" aria-label="Toggle navigation">
-        <span></span>
-        <span></span>
-        <span></span>
+      <label for="menu-toggle" class="menu-icon">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
       </label>
 
       <ul class="nav-links">
@@ -47,8 +59,12 @@
 
       <a href="#contact" class="nav-btn">Let's Talk ↗</a>
 
-      <!-- DARK / LIGHT MODE BUTTON -->
-      <button type="button" id="themeToggle" class="theme-toggle">
+      <!-- DARK / LIGHT MODE -->
+      <button
+        type="button"
+        id="themeToggle"
+        class="theme-toggle"
+        aria-label="Switch to dark mode">
         🌙 Dark Mode
       </button>
 
@@ -56,9 +72,9 @@
 
   </header>
 
-  <main>
+  <main id="main-content">
 
-    <!-- HOME SECTION -->
+    <!-- HOME -->
     <section class="hero section-shell" id="home">
 
       <div class="hero-content reveal">
@@ -107,28 +123,30 @@
       <div class="hero-visual reveal">
 
         <div class="photo-ring">
-          <img src="shravani.jpeg" alt="Shravani Kalekar">
+          <img
+            src="shravani.jpeg"
+            alt="Shravani Kalekar"
+            width="400"
+            height="400"
+            fetchpriority="high">
         </div>
 
         <span class="floating-note note-one">✦ Creative mind</span>
         <span class="floating-note note-two">♡ Always learning</span>
 
-        <span class="decor decor-one"></span>
-        <span class="decor decor-two"></span>
+        <span class="decor decor-one" aria-hidden="true"></span>
+        <span class="decor decor-two" aria-hidden="true"></span>
 
       </div>
 
     </section>
 
-
-    <!-- ABOUT SECTION -->
+    <!-- ABOUT -->
     <section class="section section-shell" id="about">
 
       <div class="section-heading reveal">
-
         <span class="eyebrow">GET TO KNOW ME</span>
         <h2>About <span>Me</span></h2>
-
       </div>
 
       <div class="about-card reveal">
@@ -185,27 +203,23 @@
 
     </section>
 
-
-    <!-- EDUCATION SECTION -->
+    <!-- EDUCATION -->
     <section class="section section-shell" id="education">
 
       <div class="section-heading reveal">
-
         <span class="eyebrow">MY ACADEMIC BACKGROUND</span>
         <h2>My <span>Education</span></h2>
-
       </div>
 
       <article class="education-card reveal">
 
-        <div class="education-icon">🎓</div>
+        <div class="education-icon" aria-hidden="true">🎓</div>
 
         <div class="education-details">
 
           <span class="status-pill">Currently Pursuing</span>
 
           <h3>Bachelor of Engineering</h3>
-
           <h4>Information Technology</h4>
 
           <p>VPM College</p>
@@ -220,63 +234,60 @@
 
     </section>
 
-
-    <!-- SKILLS SECTION -->
+    <!-- SKILLS -->
     <section class="section section-shell" id="skills">
 
       <div class="section-heading reveal">
-
         <span class="eyebrow">WHAT I WORK WITH</span>
         <h2>Technical <span>Skills</span></h2>
-
       </div>
 
       <div class="skills-grid">
 
         <article class="skill-card reveal">
-          <span class="skill-icon icon-purple">🌐</span>
+          <span class="skill-icon icon-purple" aria-hidden="true">🌐</span>
           <h3>HTML5</h3>
           <p>Web Structure</p>
         </article>
 
         <article class="skill-card reveal">
-          <span class="skill-icon icon-pink">🎨</span>
+          <span class="skill-icon icon-pink" aria-hidden="true">🎨</span>
           <h3>CSS3</h3>
           <p>Styling & Responsive UI</p>
         </article>
 
         <article class="skill-card reveal">
-          <span class="skill-icon icon-yellow">⚡</span>
+          <span class="skill-icon icon-yellow" aria-hidden="true">⚡</span>
           <h3>JavaScript</h3>
           <p>Frontend Development</p>
         </article>
 
         <article class="skill-card reveal">
-          <span class="skill-icon icon-blue">⚛️</span>
+          <span class="skill-icon icon-blue" aria-hidden="true">⚛️</span>
           <h3>React.js</h3>
           <p>Component-Based UI</p>
         </article>
 
         <article class="skill-card reveal">
-          <span class="skill-icon icon-green">🐍</span>
+          <span class="skill-icon icon-green" aria-hidden="true">🐍</span>
           <h3>Python</h3>
           <p>Programming</p>
         </article>
 
         <article class="skill-card reveal">
-          <span class="skill-icon icon-peach">☕</span>
+          <span class="skill-icon icon-peach" aria-hidden="true">☕</span>
           <h3>Java</h3>
           <p>Programming</p>
         </article>
 
         <article class="skill-card reveal">
-          <span class="skill-icon icon-purple">🔧</span>
+          <span class="skill-icon icon-purple" aria-hidden="true">🔧</span>
           <h3>GitHub</h3>
           <p>Version Control</p>
         </article>
 
         <article class="skill-card reveal">
-          <span class="skill-icon icon-pink">💻</span>
+          <span class="skill-icon icon-pink" aria-hidden="true">💻</span>
           <h3>VS Code</h3>
           <p>Development Tool</p>
         </article>
@@ -290,8 +301,7 @@
 
     </section>
 
-
-    <!-- PROJECTS SECTION -->
+    <!-- PROJECTS -->
     <section class="section section-shell" id="projects">
 
       <div class="section-heading reveal">
@@ -299,30 +309,24 @@
         <span class="eyebrow">MY RECENT WORK</span>
         <h2>Featured <span>Projects</span></h2>
 
-        <p>
-          Some projects that showcase my development journey.
-        </p>
+        <p>Some projects that showcase my development journey.</p>
 
       </div>
 
       <div class="projects-grid">
 
-        <!-- PROJECT 1 -->
         <article class="project-card reveal">
 
           <div class="project-image amazon-image">
-
             <div class="project-placeholder">
-              <span>🛒</span>
+              <span aria-hidden="true">🛒</span>
               <strong>Amazon Clone</strong>
             </div>
-
           </div>
 
           <div class="project-content">
 
             <span class="project-number">01 / PROJECT</span>
-
             <h3>Amazon Clone</h3>
 
             <p>
@@ -340,19 +344,21 @@
 
         </article>
 
-
-        <!-- PROJECT 2 -->
         <article class="project-card reveal">
 
           <div class="project-image">
-            <img src="event_management_system.jpeg"
-                 alt="Event Management System">
+            <img
+              src="event_management_system.jpeg"
+              alt="Event Management System project preview"
+              width="600"
+              height="400"
+              loading="lazy"
+              decoding="async">
           </div>
 
           <div class="project-content">
 
             <span class="project-number">02 / PROJECT</span>
-
             <h3>Event Management System</h3>
 
             <p>
@@ -377,19 +383,21 @@
 
         </article>
 
-
-        <!-- PROJECT 3 -->
         <article class="project-card reveal">
 
           <div class="project-image">
-            <img src="student_placement_prediction.jpeg"
-                 alt="Student Placement Prediction">
+            <img
+              src="student_placement_prediction.jpeg"
+              alt="Student Placement Prediction project preview"
+              width="600"
+              height="400"
+              loading="lazy"
+              decoding="async">
           </div>
 
           <div class="project-content">
 
             <span class="project-number">03 / PROJECT</span>
-
             <h3>Student Placement Prediction</h3>
 
             <p>
@@ -415,18 +423,21 @@
 
         </article>
 
-
-        <!-- PROJECT 4 -->
         <article class="project-card reveal">
 
           <div class="project-image">
-            <img src="react-blog-ui.jpeg" alt="React Blog UI">
+            <img
+              src="react-blog-ui.jpeg"
+              alt="React Blog user interface preview"
+              width="600"
+              height="400"
+              loading="lazy"
+              decoding="async">
           </div>
 
           <div class="project-content">
 
             <span class="project-number">04 / PROJECT</span>
-
             <h3>React Blog UI</h3>
 
             <p>
@@ -451,19 +462,21 @@
 
         </article>
 
-
-        <!-- PROJECT 5 -->
         <article class="project-card reveal">
 
           <div class="project-image">
-            <img src="practice-react.jpeg"
-                 alt="React Components Practice">
+            <img
+              src="practice-react.jpeg"
+              alt="React Components Practice project preview"
+              width="600"
+              height="400"
+              loading="lazy"
+              decoding="async">
           </div>
 
           <div class="project-content">
 
             <span class="project-number">05 / PROJECT</span>
-
             <h3>React Components Practice</h3>
 
             <p>
@@ -492,14 +505,12 @@
 
     </section>
 
-
-    <!-- CONTACT SECTION -->
+    <!-- CONTACT -->
     <section class="section section-shell" id="contact">
 
       <div class="section-heading reveal">
 
         <span class="eyebrow">LET'S CONNECT</span>
-
         <h2>Get In <span>Touch</span></h2>
 
         <p>
@@ -549,8 +560,7 @@
 
         </div>
 
-
-        <!-- CONTACT FORM WITH EMAIL VALIDATION -->
+        <!-- CONTACT FORM -->
         <form class="contact-form" id="contactForm" novalidate>
 
           <label for="name">Your Name</label>
@@ -560,8 +570,8 @@
             id="name"
             name="name"
             placeholder="Enter your name"
-            required
-          >
+            autocomplete="name"
+            required>
 
           <label for="email">Your Email</label>
 
@@ -570,8 +580,9 @@
             id="email"
             name="email"
             placeholder="Enter your email"
-            required
-          >
+            autocomplete="email"
+            aria-describedby="emailError"
+            required>
 
           <label for="message">Your Message</label>
 
@@ -580,22 +591,23 @@
             name="message"
             rows="5"
             placeholder="Write your message..."
-            required
-          ></textarea>
+            required></textarea>
 
           <button type="submit" class="btn btn-primary">
             Send Message ↗
           </button>
 
-          <!-- ERROR MESSAGE -->
-          <p id="emailError"
-             class="form-message error-message"
-             role="alert"></p>
+          <p
+            id="emailError"
+            class="form-message error-message"
+            role="alert"
+            aria-live="assertive"></p>
 
-          <!-- SUCCESS MESSAGE -->
-          <p id="successMessage"
-             class="form-message success-message"
-             role="status"></p>
+          <p
+            id="successMessage"
+            class="form-message success-message"
+            role="status"
+            aria-live="polite"></p>
 
         </form>
 
@@ -605,13 +617,10 @@
 
   </main>
 
-
   <!-- FOOTER -->
   <footer class="footer">
 
-    <a href="#home" class="logo">
-      Shravani<span>.</span>
-    </a>
+    <a href="#home" class="logo">Shravani<span>.</span></a>
 
     <p>Designed & Built with care by Shravani Kalekar</p>
 
@@ -619,8 +628,7 @@
 
   </footer>
 
-
-  <!-- BACK TO TOP BUTTON -->
+  <!-- BACK TO TOP -->
   <button
     type="button"
     id="backToTop"
@@ -629,17 +637,8 @@
     ↑
   </button>
 
-
-  <!-- JAVASCRIPT FILE -->
-  <script src="script.js"></script>
+  <!-- JAVASCRIPT -->
+  <script src="script.js" defer></script>
 
 </body>
 </html>
-
-
-
-
-
-
-
-

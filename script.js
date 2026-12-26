@@ -1,118 +1,122 @@
-// ========================================
-// WEEK 3: ADD JAVASCRIPT
-// Portfolio: Shravani Kalekar
-// ========================================
 
+"use strict";
 
+// ========================================
 // 1. DARK / LIGHT MODE
+// ========================================
 
 const themeToggle = document.getElementById("themeToggle");
 
 if (themeToggle) {
-  themeToggle.addEventListener("click", function () {
+  themeToggle.addEventListener("click", () => {
+    const isDark = document.body.classList.toggle("dark-mode");
 
-    document.body.classList.toggle("dark-mode");
+    themeToggle.textContent = isDark
+      ? "☀️ Light Mode"
+      : "🌙 Dark Mode";
 
-    const darkModeEnabled =
-      document.body.classList.contains("dark-mode");
-
-    if (darkModeEnabled) {
-      themeToggle.textContent = "☀️ Light Mode";
-      themeToggle.setAttribute(
-        "aria-label",
-        "Switch to light mode"
-      );
-    } else {
-      themeToggle.textContent = "🌙 Dark Mode";
-      themeToggle.setAttribute(
-        "aria-label",
-        "Switch to dark mode"
-      );
-    }
-
+    themeToggle.setAttribute(
+      "aria-label",
+      isDark ? "Switch to light mode" : "Switch to dark mode"
+    );
   });
 }
 
 
-// 2. CONTACT FORM EMAIL VALIDATION
+// ========================================
+// 2. CONTACT FORM VALIDATION
+// ========================================
 
 const contactForm = document.getElementById("contactForm");
 
 if (contactForm) {
+  const emailInput = document.getElementById("email");
+  const emailError = document.getElementById("emailError");
+  const successMessage = document.getElementById("successMessage");
 
-  contactForm.addEventListener("submit", function (event) {
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
+  contactForm.addEventListener("submit", (event) => {
     event.preventDefault();
-
-    const emailInput = document.getElementById("email");
-    const emailError = document.getElementById("emailError");
-    const successMessage =
-      document.getElementById("successMessage");
-
-    const email = emailInput.value.trim();
-
-    const emailPattern =
-      /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
     emailError.textContent = "";
     successMessage.textContent = "";
 
+    emailInput.removeAttribute("aria-invalid");
+
+    const email = emailInput.value.trim();
+
     if (email === "") {
+      emailError.textContent = "Please enter your email address.";
 
-      emailError.textContent =
-        "Please enter your email address.";
-
+      emailInput.setAttribute("aria-invalid", "true");
       emailInput.focus();
-
-    } else if (!emailPattern.test(email)) {
-
-      emailError.textContent =
-        "Please enter a valid email address.";
-
-      emailInput.focus();
-
-    } else {
-
-      successMessage.textContent =
-        "Your email address is valid! (Demo only — no message was sent.)";
-
-      contactForm.reset();
-
+      return;
     }
 
+    if (!emailPattern.test(email)) {
+      emailError.textContent = "Please enter a valid email address.";
+
+      emailInput.setAttribute("aria-invalid", "true");
+      emailInput.focus();
+      return;
+    }
+
+    emailInput.removeAttribute("aria-invalid");
+
+    successMessage.textContent =
+      "Your email address is valid! (Demo only — no message was sent.)";
+
+    contactForm.reset();
   });
 
+  emailInput.addEventListener("input", () => {
+    emailError.textContent = "";
+    emailInput.removeAttribute("aria-invalid");
+  });
 }
 
 
+// ========================================
 // 3. BACK TO TOP BUTTON
+// ========================================
 
 const backToTop = document.getElementById("backToTop");
 
 if (backToTop) {
+  const updateBackToTop = () => {
+    backToTop.style.display =
+      window.scrollY > 200 ? "block" : "none";
+  };
 
-  window.addEventListener("scroll", function () {
-
-    if (window.scrollY > 200) {
-
-      backToTop.style.display = "block";
-
-    } else {
-
-      backToTop.style.display = "none";
-
-    }
-
+  window.addEventListener("scroll", updateBackToTop, {
+    passive: true
   });
 
-
-  backToTop.addEventListener("click", function () {
-
+  backToTop.addEventListener("click", () => {
     window.scrollTo({
       top: 0,
-      behavior: "smooth"
+      behavior: window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+      ).matches ? "auto" : "smooth"
     });
-
   });
 
+  updateBackToTop();
+}
+
+
+// ========================================
+// 4. MOBILE NAVIGATION
+// ========================================
+
+const menuToggle = document.getElementById("menu-toggle");
+const navLinks = document.querySelectorAll(".nav-links a");
+
+if (menuToggle) {
+  navLinks.forEach((link) => {
+    link.addEventListener("click", () => {
+      menuToggle.checked = false;
+    });
+  });
 }
