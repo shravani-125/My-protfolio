@@ -1450,3 +1450,14 @@ body.dark-mode .success-message {
 .skip-link:focus {
   top: 10px;
 }
+/* FINAL FIX - IT ENGINEERING CONTRAST */
+
+.stat-card.stat-blue {
+  background-color: #dff2ff;
+  color: #10435f !important;
+}
+
+.stat-card.stat-blue span,
+.stat-card.stat-blue strong {
+  color: #10435f !important;
+}
