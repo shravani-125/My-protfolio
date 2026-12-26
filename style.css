@@ -1318,3 +1318,135 @@ body.dark-mode .theme-toggle {
     height: 44px;
   }
 }
+
+
+/* =====================================
+   ACCESSIBILITY & PERFORMANCE IMPROVEMENTS
+   ===================================== */
+
+/* Better readable text contrast */
+:root {
+  --muted: #595365;
+}
+
+/* Improve text contrast */
+.nav-links a {
+  color: #514a5d;
+}
+
+.eyebrow {
+  color: #7136a8;
+}
+
+.project-number {
+  color: #8b285a;
+}
+
+.project-link {
+  color: #7136a8;
+}
+
+.education-details .education-result {
+  color: #9b2d63;
+}
+
+.social-links a {
+  color: #514a5d;
+}
+
+.contact-item h4 {
+  color: #7136a8;
+}
+
+/* Visible keyboard focus */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+.menu-icon:focus-visible {
+  outline: 3px solid #7136a8;
+  outline-offset: 4px;
+}
+
+/* Form validation */
+.contact-form input[aria-invalid="true"] {
+  border: 2px solid #c62828;
+}
+
+.form-message {
+  overflow-wrap: anywhere;
+}
+
+/* Stable image dimensions */
+.project-image img {
+  aspect-ratio: 3 / 2;
+}
+
+/* Reduce animation for users who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Improve mobile menu checkbox accessibility */
+@media (max-width: 700px) {
+  .menu-toggle:focus-visible + .menu-icon {
+    outline: 3px solid #7136a8;
+    outline-offset: 4px;
+  }
+}
+
+/* Dark mode readable text */
+body.dark-mode .nav-links a,
+body.dark-mode .social-links a,
+body.dark-mode .project-link,
+body.dark-mode .project-number,
+body.dark-mode .education-details .education-result {
+  color: #eadcff;
+}
+
+body.dark-mode .eyebrow {
+  color: #eadcff;
+}
+
+body.dark-mode .contact-item h4 {
+  color: #eadcff;
+}
+
+/* Better form error visibility */
+.error-message {
+  color: #b42335;
+  font-weight: 700;
+}
+
+body.dark-mode .error-message {
+  color: #ff9da8;
+}
+
+.success-message {
+  color: #176b3a;
+}
+
+body.dark-mode .success-message {
+  color: #8de5ac;
+}
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 10px;
+  z-index: 9999;
+  padding: 12px 18px;
+  background: #29243a;
+  color: #ffffff;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 10px;
+}
