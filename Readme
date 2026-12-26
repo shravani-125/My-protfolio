@@ -1,0 +1,68 @@
+# 🌸 Personal Portfolio Website
+
+Welcome to my personal portfolio! This website showcases my skills, education, projects, and contact information as a Third-Year Information Technology Engineering student.
+
+## 🌐 Live Website
+
+[Visit My Portfolio](https://shravani-125.github.io/My-protfolio/)
+
+## 👩‍💻 About Me
+
+I am a Third-Year Information Technology Engineering student interested in Web Development and building responsive, user-friendly websites.
+
+I enjoy learning new technologies and creating projects to improve my development skills.
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Google Fonts
+- Git & GitHub
+
+## ✨ Features
+
+- Responsive design for mobile and desktop
+- Modern Lavender and Blush Pink theme
+- Dark and Light Mode toggle
+- About Me section
+- Education section
+- Skills section
+- Projects showcase with live links
+- Contact form with email validation
+- Back-to-top button
+- Smooth scrolling and animations
+
+## 📂 Project Structure
+
+```text
+My-protfolio/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
+
+## 🚀 Deployment
+
+This portfolio is hosted using **GitHub Pages**.
+
+Live URL: https://shravani-125.github.io/My-protfolio/
+
+## 📬 Contact
+
+- GitHub: [shravani-125](https://github.com/shravani-125)
+- Email: shravanikalekar12@gmail.com
+
+## 🔮 Future Improvements
+
+1. Optimize images for faster loading.
+2. Improve website accessibility and colour contrast.
+3. Enhance mobile responsiveness.
+4. Add more projects with live demo links.
+5. Connect the contact form to an email service.
+
+---
+
+⭐ Thank you for visiting my portfolio!
